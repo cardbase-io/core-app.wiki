@@ -1,0 +1,2 @@
+- Open sourced under GPLv3. 
+- additionally, contains module name changes and repository name changes.
