@@ -1,5 +1,5 @@
 How to Start
-- xx
+- [after forking](https://github.com/cardbase-io/core-app/wiki/Preparations---general)
 
 Release Notes
 
