@@ -1,0 +1,16 @@
+
+- [x] after **forking**
+    - [x] be sure, change default branch to `development`
+    - [x] check remote rep. config (push and fetch may differ. urls)
+   - [x] enable projects
+   - [x] enable issues
+   - [x] create new tags 
+       - [x] project-name: #ecfd12,
+       - [x] logical: #ffadb2 such as ux, marktech, seo
+       - [ ] add tags to current issues
+- [x] establish branch strategy
+    - [x] master
+    - [ ] demo
+    - [x] release
+    - [x] development
+       - [ ] N features
