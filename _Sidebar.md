@@ -1,6 +1,11 @@
 How to Start
 - [after forking](https://github.com/cardbase-io/core-app/wiki/Preparations---general)
 
+Release & Branch Strategy
+
+- [Rules]()
+- ...
+
 Release Notes
 
 - [v0.0.5-Initialize-Opensourced](https://github.com/tansudasli/cardbase.io/wiki/v0.0.5-Initialize-Opensourced)
