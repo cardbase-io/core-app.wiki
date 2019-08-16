@@ -2,8 +2,7 @@
 
 - [for cardbaseio](https://github.com/cardbase-io/core-app/wiki/Preparations---general)
 - [for forked reps.](https://github.com/cardbase-io/core-app/wiki/Preparations---on-github)
-
-- [Rules for github labels]()
+- [about labels]()
 
 ##### Release & Branch Strategy
 
