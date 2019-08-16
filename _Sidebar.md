@@ -1,6 +1,7 @@
+How to Start
+- xx
+
 Release Notes
-
-
 
 - [v0.0.5-Initialize-Opensourced](https://github.com/tansudasli/cardbase.io/wiki/v0.0.5-Initialize-Opensourced)
 - [v0.0.4-Initialize-Theming](https://github.com/tansudasli/angular-sandbox/wiki/v0.0.4-Initialize-Theming)
