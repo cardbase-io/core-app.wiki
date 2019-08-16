@@ -1,12 +1,14 @@
-How to Start
-- [after forking](https://github.com/cardbase-io/core-app/wiki/Preparations---general)
+##### How to Start
 
-Release & Branch Strategy
+- [after forking](https://github.com/cardbase-io/core-app/wiki/Preparations---general)
+- [on github](https://github.com/cardbase-io/core-app/wiki/Preparations---on-github)
+
+##### Release & Branch Strategy
 
 - [Rules]()
 - ...
 
-Release Notes
+##### Release Notes
 
 - [v0.0.5-Initialize-Opensourced](https://github.com/tansudasli/cardbase.io/wiki/v0.0.5-Initialize-Opensourced)
 - [v0.0.4-Initialize-Theming](https://github.com/tansudasli/angular-sandbox/wiki/v0.0.4-Initialize-Theming)
